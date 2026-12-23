@@ -42,7 +42,7 @@ A backend e-commerce application built using Java and Spring Boot with Microserv
 5. Start API Gateway
 6. Start User, Product, and Admin services
 7. Test APIs using Postman
-
+   
 ## Author
 Aditya Sonawane
 Java Backend Developer
